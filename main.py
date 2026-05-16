@@ -57,7 +57,7 @@ OFFLINE_HTML = """
     </style>
 </head>
 <body>
-    <div class="icon">✈️</div>
+    <div class="icon">[AIRPLANE]</div>
     <h1>GeoFS Desktop</h1>
     <p>You are currently offline. GeoFS requires an internet connection to load terrain and flight data.</p>
     <div class="status">Status: Offline Mode</div>
@@ -98,12 +98,9 @@ class GeoFSApp:
             url=url if url else f"data:text/html,{OFFLINE_HTML}",
             width=1280,
             height=800,
-            min_width=800,
-            min_height=600,
             resizable=True,
             fullscreen=False,
-            text_select=False,
-            zoom=True
+            text_select=False
         )
         
         # Start the application
@@ -117,9 +114,9 @@ class GeoFSApp:
         # Try to connect
         print("Checking connection...")
         if self.check_connection():
-            print("✓ Online mode - Loading GeoFS")
+            print("[OK] Online mode - Loading GeoFS")
         else:
-            print("✗ Offline mode - Limited functionality")
+            print("[X] Offline mode - Limited functionality")
         
         print("Starting GeoFS Desktop...")
         self.create_window()

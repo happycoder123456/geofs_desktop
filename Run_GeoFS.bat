@@ -7,7 +7,6 @@ python --version >nul 2>&1
 if errorlevel 1 (
     echo Error: Python not found
     echo Please install Python 3.9+ from https://python.org
-    echo Then run: pip install pywebview
     pause
     exit /b 1
 )
@@ -19,5 +18,5 @@ if errorlevel 1 (
     pip install pywebview
 )
 
-REM Run GeoFS
-python "%~dp0main.py"
+REM Run GeoFS from the app folder
+python "C:\Users\happy\Documents\GeoFS_Desktop_App\main.py"
