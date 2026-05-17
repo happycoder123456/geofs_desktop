@@ -6,7 +6,7 @@ A standalone desktop application for GeoFS flight simulator.
 
 - **Desktop Experience** - Native window with custom title bar
 - **Online/Offline Mode** - Detects connection and shows offline page when disconnected
-- **Standalone** - Runs as a single .exe file
+- **Standalone** - Runs as a .bat file
 
 ## Requirements
 
@@ -15,7 +15,7 @@ A standalone desktop application for GeoFS flight simulator.
 
 ## Usage
 
-1. Run `GeoFS_Desktop.exe`
+1. Run `GeoFS_run.bat`
 2. Wait for GeoFS to load
 3. Enjoy flying!
 
